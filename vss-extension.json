@@ -1,0 +1,52 @@
+{
+  "manifestVersion": 1,
+  "id": "time-in-state-hours-extension",
+  "name": "Time in State Hours Calculator",
+  "version": "0.5.0",
+  "publisher": "BBS",
+  "description": "Calculates time spent in each state for Task, Bug, and Customer Bug work items",
+  "targets": [
+    {
+      "id": "Microsoft.VisualStudio.Services"
+    }
+  ],
+  "scopes": [
+    "vso.work",
+    "vso.work_write"
+  ],
+  "categories": [
+    "Azure Boards"
+  ],
+  "content": {
+    "details": {
+      "path": "overview.md"
+    }
+  },
+  "files": [
+    {
+      "path": "dist",
+      "addressable": true
+    },
+    {
+      "path": "images",
+      "addressable": true
+    }
+  ],
+  "contributions": [
+    {
+      "id": "time-in-state-calculator-button",
+      "type": "ms.vss-work-web.work-item-context-menu",
+      "description": "Calculate Time in State Hours",
+      "targets": [
+        "ms.vss-work-web.work-item-context-menu"
+      ],
+      "properties": {
+        "text": "Calculate Time in State Hours",
+        "title": "Calculate Time in State Hours",
+        "icon": "images/clock-icon.png",
+        "uri": "dist/time-in-state-calculator.js",
+        "registeredObjectId": "timeInStateCalculator"
+      }
+    }
+  ]
+}

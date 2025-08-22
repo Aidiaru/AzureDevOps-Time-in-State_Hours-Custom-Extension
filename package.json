@@ -1,32 +1,26 @@
 {
-  "name": "azure-devops-extension",
-  "version": "1.0.0",
-  "description": "An Azure DevOps extension that calculates the duration of work items in each state.",
-  "main": "src/extension.ts",
+  "name": "time-in-state-hours-extension",
+  "version": "0.5.0",
+  "description": "Azure DevOps Extension to calculate time spent in each state for work items",
+  "main": "dist/time-in-state-calculator.js",
   "scripts": {
-    "build": "tsc",
-    "start": "node ./out/extension.js"
-  },
-  "dependencies": {
-    "azure-devops-extension-sdk": "^2.0.0"
+    "build": "webpack --mode production",
+    "build:dev": "webpack --mode development",
+    "watch": "webpack --mode development --watch",
+    "package": "tfx extension create --manifest-globs vss-extension.json",
+    "clean": "rimraf dist"
   },
   "devDependencies": {
-    "typescript": "^4.0.0",
-    "ts-loader": "^8.0.0",
-    "webpack": "^5.0.0",
-    "webpack-cli": "^4.0.0"
+    "@types/node": "^18.0.0",
+    "rimraf": "^3.0.2",
+    "tfx-cli": "^0.21.3",
+    "ts-loader": "^9.4.0",
+    "typescript": "^4.9.0",
+    "webpack": "^5.75.0",
+    "webpack-cli": "^5.0.0"
   },
-  "repository": {
-    "type": "git",
-    "url": "https://your-repo-url.git"
-  },
-  "keywords": [
-    "azure-devops",
-    "extension",
-    "tfs",
-    "work-item",
-    "duration"
-  ],
-  "author": "Your Name",
-  "license": "MIT"
+  "dependencies": {
+    "azure-devops-extension-api": "^4.0.0",
+    "azure-devops-extension-sdk": "^4.0.0"
+  }
 }
