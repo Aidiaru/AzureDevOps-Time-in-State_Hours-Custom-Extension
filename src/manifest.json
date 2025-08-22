@@ -1,0 +1,35 @@
+{
+  "manifestVersion": 1,
+  "id": "com.example.azuredevopsextension",
+  "name": "Azure DevOps Duration Calculator",
+  "version": "1.0.0",
+  "publisher": "example",
+  "description": "Calculates the duration each Task, Bug, and Customer Bug work item spends in each state.",
+  "targets": [
+    {
+      "id": "Microsoft.VisualStudio.Services",
+      "version": ">= 16.0"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "durationCalculator",
+      "type": "ms.vss-web.hub",
+      "properties": {
+        "name": "Duration Calculator",
+        "uri": "index.html",
+        "order": 1
+      }
+    }
+  ],
+  "scopes": [
+    "vso.work",
+    "vso.build"
+  ],
+  "files": [
+    {
+      "path": "index.html",
+      "content": "index.html"
+    }
+  ]
+}

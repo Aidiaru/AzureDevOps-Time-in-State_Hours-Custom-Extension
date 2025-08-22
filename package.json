@@ -1,0 +1,32 @@
+{
+  "name": "azure-devops-extension",
+  "version": "1.0.0",
+  "description": "An Azure DevOps extension that calculates the duration of work items in each state.",
+  "main": "src/extension.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node ./out/extension.js"
+  },
+  "dependencies": {
+    "azure-devops-extension-sdk": "^2.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "ts-loader": "^8.0.0",
+    "webpack": "^5.0.0",
+    "webpack-cli": "^4.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://your-repo-url.git"
+  },
+  "keywords": [
+    "azure-devops",
+    "extension",
+    "tfs",
+    "work-item",
+    "duration"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
